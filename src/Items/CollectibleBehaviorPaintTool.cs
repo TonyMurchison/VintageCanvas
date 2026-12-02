@@ -53,6 +53,9 @@ namespace VintageCanvas.src.Items
                         bpj.ContainerInteractions(begs, s, byPlayer, blockSel);
 
                     }
+
+                    //TODO 
+                    /*
                     if (blockSel.Block is BlockShelf)
                     {
                         BlockEntityShelf bes = byEntity.World.BlockAccessor.GetBlockEntity(blockSel.Position) as BlockEntityShelf;
@@ -72,6 +75,7 @@ namespace VintageCanvas.src.Items
                             bpj.ContainerInteractions(bes, bes.Inventory[selbox], byPlayer, blockSel);
                         }
                     }
+                    */
 
                     handling = EnumHandling.PreventDefault;
                     handHandling = EnumHandHandling.PreventDefault;

@@ -49,8 +49,7 @@ namespace VintageCanvas.src.Blocks
                 if (ee.pixeldata != null)
                 {
                     dropStack[1] = ee.CanvasSlot.Itemstack;
-                    var pdata = SerializerUtil.Serialize(ee.pixeldata);
-                    dropStack[1].Attributes.SetBytes("vc_pixeldata", pdata);
+                    dropStack[1].Attributes.SetBytes("vc_pixeldata", TextureUtil.WriteCompressedPixelData(ee.pixeldata));
                     dropStack[1].Attributes.SetBool("vc_rendered", false);
                 }
                 return dropStack;
@@ -139,7 +138,8 @@ namespace VintageCanvas.src.Blocks
             EntityPlayer player = byPlayer.Entity;
             var pru = new PickingRayUtil();
             ClientMain mainworld = capi.World as ClientMain;
-            Ray playerray = pru.GetPickingRayByMouseCoordinates(mainworld);
+
+            Ray playerray = pru.GetPickingRayByMouseCoordinates(mainworld, capi.Input.MouseX, capi.Input.MouseY);
 
             Vec3d raystart = playerray.origin;
             Vec3d raydir = playerray.dir;

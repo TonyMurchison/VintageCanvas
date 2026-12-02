@@ -11,6 +11,8 @@ namespace VintageCanvas.src.Blocks
 {
     internal class BlockFrescoPlaster : Block
     {
+
+
         public override void OnHeldInteractStart(ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handling)
         {
             if (blockSel.Block is BlockMicroBlock

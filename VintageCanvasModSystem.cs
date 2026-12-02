@@ -47,6 +47,7 @@ namespace VintageCanvas
             api.RegisterBlockEntityClass("BlockEntityPalette", typeof(BlockEntityPalette));
             api.RegisterCollectibleBehaviorClass("CollectibleBehaviorPaintTool", typeof(CollectibleBehaviorPaintTool));
             api.RegisterCollectibleBehaviorClass("CollectibleBehaviorDecorTool", typeof(CollectibleBehaviorDecorTool));
+            api.RegisterBlockBehaviorClass("BlockBehaviorPlasterDecor", typeof(BlockBehaviorPlasterDecor));
 
             new Harmony("vintagecanvas").PatchAll();
 

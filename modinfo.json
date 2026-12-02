@@ -7,8 +7,8 @@
         "Tony Murchison"
     ],
     "description": "In-world painting mod",
-    "version": "1.4.2",
+    "version": "1.4.4",
   "dependencies": {
-    "game": "1.22.0"
+    "game": "1.23.0-pre.2"
   }
 }

@@ -240,7 +240,7 @@ namespace VintageCanvas.src.Blocks
             return slot.Itemstack.Collectible.Code.ToShortString() + "-" + jarcontent?.StackSize + "x" + jarcontent?.Collectible.Code.ToShortString()
                 + "+" + brushkey;
         }
-        public bool ContainerInteractions(BlockEntityContainer be, ItemSlot slot, IPlayer byPlayer, BlockSelection blockSel)
+        public bool ContainerInteractions(BlockEntity be, ItemSlot slot, IPlayer byPlayer, BlockSelection blockSel)
         {
             ItemStack heldStack = byPlayer.InventoryManager.ActiveHotbarSlot?.Itemstack;
             if (heldStack == null )
@@ -495,7 +495,8 @@ namespace VintageCanvas.src.Blocks
                 return true;
             }
         }
-        bool IContainedInteractable.OnContainedInteractStart(BlockEntityContainer be, ItemSlot slot, IPlayer byPlayer, BlockSelection blockSel)
+
+        bool IContainedInteractable.OnContainedInteractStart(BlockEntity be, ItemSlot slot, IPlayer byPlayer, BlockSelection blockSel)
         {
             //First sees if there are brush storage interactions to be taken.
             if (BrushStorageInteraction(slot, byPlayer))
